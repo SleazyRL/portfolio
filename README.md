@@ -1,8 +1,4 @@
-Portfolio de Jakub Boguszynski
-
-🇫🇷 Français · 🇬🇧 English
-
-🇫🇷 Français
+#🇫🇷 Français#
 
 Portfolio personnel d'un étudiant en BTS SIO (lycée Monnet-Mermoz, Aurillac). Il présente mes projets, mes stages, mes compétences et ce que j'apprends en formation.
 
@@ -22,13 +18,23 @@ JavaScript léger pour le confort : gestion du focus, fermeture avec Échap, env
 Formulaire de contact envoyé via Web3Forms, avec un champ anti-spam
 Accessibilité : lien d'évitement, navigation au clavier, attributs ARIA, contrastes soignés
 Styles d'impression et balises Open Graph pour l'aperçu des liens partagés
-Structure
-├── index.html        Page d'accueil
-├── formation.html    Page de formation
-├── style.css         Styles du site
-├── animations.js     Fenêtres, focus et formulaire
-├── cv/               CV en PDF
-└── images/           Avatar, favicon, photos des projets
+
+#Structure :# 
+
+Fichier / dossier	Rôle
+index.html	Page d'accueil
+formation.html	Page de formation
+style.css	Styles du site
+animations.js	Fenêtres, focus et formulaire
+cv/	CV en PDF
+images/	Avatar, favicon, photos des projets
+Déploiement
+
+Le site est hébergé gratuitement avec GitHub Pages, directement depuis la branche principale du dépôt.
+
+Contact
+
+LinkedIn · GitHub
 
 🇬🇧 English
 
@@ -51,9 +57,17 @@ Contact form sent through Web3Forms, with an anti-spam field
 Accessibility: skip link, keyboard navigation, ARIA attributes, careful contrast
 Print styles and Open Graph tags for link previews
 Structure
-├── index.html        Home page
-├── formation.html    Training page
-├── style.css         Site styles
-├── animations.js     Pop-ups, focus and form
-├── cv/               CV in PDF
-└── images/           Avatar, favicon, project photos
+File / folder	Role
+index.html	Home page
+formation.html	Training page
+style.css	Site styles
+animations.js	Pop-ups, focus and form
+cv/	CV in PDF
+images/	Avatar, favicon, project photos
+Deployment
+
+The site is hosted for free on GitHub Pages, straight from the repository's main branch.
+
+Contact
+
+LinkedIn · GitHub
