@@ -1,4 +1,10 @@
-#Portfolio personnel d'un étudiant en BTS SIO (lycée Monnet-Mermoz, Aurillac). Il présente mes projets, mes stages, mes compétences et ce que j'apprends en formation.
+Portfolio de Jakub Boguszynski
+
+🇫🇷 Français · 🇬🇧 English
+
+🇫🇷 Français
+
+Portfolio personnel d'un étudiant en BTS SIO (lycée Monnet-Mermoz, Aurillac). Il présente mes projets, mes stages, mes compétences et ce que j'apprends en formation.
 
 Site en ligne : sleazyrl.github.io/portfolio
 
@@ -23,24 +29,8 @@ Structure
 ├── animations.js     Fenêtres, focus et formulaire
 ├── cv/               CV en PDF
 └── images/           Avatar, favicon, photos des projets
-Lancer en local
 
-Aucune installation nécessaire : ouvrir index.html dans un navigateur, ou lancer un petit serveur local :
-
-bash
-python3 -m http.server 8000
-
-Puis aller sur http://localhost:8000.
-
-Déploiement
-
-Le site est hébergé gratuitement avec GitHub Pages, directement depuis la branche principale du dépôt.
-
-Contact
-
-LinkedIn · GitHub
-
-English
+🇬🇧 English
 
 Personal portfolio of a BTS SIO student (Lycée Monnet-Mermoz, Aurillac, France). It showcases my projects, internships, skills and what I'm learning in my degree.
 
