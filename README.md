@@ -1,4 +1,4 @@
-#🇫🇷 Français#
+🇫🇷 Français
 
 Portfolio personnel d'un étudiant en BTS SIO (lycée Monnet-Mermoz, Aurillac). Il présente mes projets, mes stages, mes compétences et ce que j'apprends en formation.
 
@@ -19,7 +19,7 @@ Formulaire de contact envoyé via Web3Forms, avec un champ anti-spam
 Accessibilité : lien d'évitement, navigation au clavier, attributs ARIA, contrastes soignés
 Styles d'impression et balises Open Graph pour l'aperçu des liens partagés
 
-#Structure :# 
+Structure :
 
 Fichier / dossier	Rôle
 index.html	Page d'accueil
